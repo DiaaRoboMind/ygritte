@@ -66,30 +66,8 @@ arm.off                          % hold the arm first: the motors release
 For the Simscape Multibody model, run `build_arm` and press Run in Simulink.
 It was made in MATLAB R2026b, where Mechanics Explorer needs a separate Java install.
 
-### Angles
 
-| Angle | Zero | Positive | Range |
-|---|---|---|---|
-| base | straight ahead | left | -45 to 45 |
-| lower arm | vertical | forward | -10 to 55 |
-| upper arm | level | up | -70 to 34 |
 
-Some combinations inside these ranges are refused too, because the two arms would touch.
-
-**Check your own servos first.** The zero positions in `ARM_deg.ino` (`ZERO_B`, `ZERO_S`, `ZERO_E`) fit this arm only. On another arm, wrong values can push the servos against the frame.
-
-## Known limits
-
-- SG90 servos send no position back, so the software assumes the arm starts in the home pose.
-- The gripper works, but its open and closed positions are not calibrated yet.
-- The fingers are fixed in the simulation.
-
-## Roadmap
-
-- **1.1** pick and place
-- **1.2** inverse kinematics: go to any point
-- **2.0** camera (ESP32-CAM) and colour sorting
-- **3.0** object recognition
 
 ## Credits
 
