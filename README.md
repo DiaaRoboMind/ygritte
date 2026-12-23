@@ -11,7 +11,18 @@ arm.go(20, 30, -15)      % the real arm and the 3D model move together
 
 **The real arm**
 
+https://github.com/user-attachments/assets/6bd5ece6-79ee-4033-a70d-60bf82349e6e
+
+https://github.com/user-attachments/assets/1786dfb7-ddf2-4a6d-b4db-67ddd030a6a6
+
 **The simulation**
+
+https://github.com/user-attachments/assets/ddf1adbd-ff28-42f9-9e86-9f0d069913da
+
+
+
+
+
 
 ![Simulated poses](media/model_poses.png)
 
@@ -40,8 +51,6 @@ arm.go(20, 30, -15)      % the real arm and the 3D model move together
 | Lower arm | 12 |
 | Upper arm | 4 |
 | Gripper | 3 |
-
-Lithium cells can start a fire if they are shorted. Insulate every joint, and take the cells out when you stop.
 
 
 
