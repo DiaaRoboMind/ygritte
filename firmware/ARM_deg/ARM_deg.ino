@@ -1,4 +1,3 @@
-// EEZYbotARM - angle control with collision protection
 //   b 20    base angle            (deg, 0 = straight)
 //   s 30    lower arm lean        (deg, 0 = vertical, + = forward)
 //   e -10   upper arm elevation   (deg, 0 = level,    + = up)
