@@ -1,0 +1,7 @@
+matlab/stl/*.STL
+matlab/stl/*.stl
+*.slx
+*.slxc
+*.slx.autosave
+*.asv
+slprj/
